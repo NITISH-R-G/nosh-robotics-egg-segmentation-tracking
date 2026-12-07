@@ -3,7 +3,7 @@ charset-normalizer==3.4.4
 colorama==0.4.6
 contourpy==1.4.0
 cycler==0.12.1
-filelock==4.2.4
+filelock==4.3.0
 fonttools==4.68.0
 fsspec==2026.9.0
 ImageIO==2.38.1
